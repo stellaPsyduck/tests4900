@@ -1,0 +1,4 @@
+# Ignore local Python environment/library files stored in .tests
+.tests/
+__pycache__/
+*.py[cod]
