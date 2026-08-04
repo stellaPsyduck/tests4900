@@ -1,0 +1,29 @@
+{
+    "config": {
+        "batch_size": 128,
+        "dropout": 0.3,
+        "epochs": 200,
+        "lr": 0.00698958871212247,
+        "neurons": 128,
+        "optimizer": "adam",
+        "weight_decay": 0.00016110783994372933
+    },
+    "feature_cols": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+    ],
+    "input_size": 11,
+    "num_classes": 2,
+    "test_acc": 0.7446153846153846,
+    "test_macro_f1": 0.7395478522822485,
+    "test_weighted_f1": 0.7491985204755004
+}
